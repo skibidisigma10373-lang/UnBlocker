@@ -17,6 +17,7 @@ const TARGET_URL = 'https://duckmath.org/';
 const UNLOCK_TARGETS: Record<string, string> = {
   unblocked: 'https://duckmath.org/',
   'La calabaza': 'https://edgartapia-classroom-help.netlify.app',
+  MANGO: 'https://nuncatscapetime-editionbeta.ai.studio/',
 };
 const LOGO_SRC = '/assets/aistudio/image_c045ef_81ebd2c2.jpg';
 
